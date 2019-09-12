@@ -1,5 +1,7 @@
 <h2>Index</h2>
 
+[Introduction to FusionYAML](https://github.com/FusionYAML/FusionYAML/wiki/FusionYAML#fusionyaml-introduction)
+
 ---------------
 
 <h2>FusionYAML Introduction</h2>
