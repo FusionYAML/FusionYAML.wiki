@@ -1,4 +1,4 @@
-<h2>Index</h2>
+<h2>Page Index</h2>
 
 [Introduction to FusionYAML](https://github.com/FusionYAML/FusionYAML/wiki/FusionYAML#fusionyaml-introduction)
 
