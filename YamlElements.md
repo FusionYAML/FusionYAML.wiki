@@ -1,6 +1,6 @@
 ## What is a YamlElement?
 
-A YamlElement is basically anything that has a value. The number 5 is a YamlElement. A string with values "abcd" is a YamlElement. The boolean value true is a YamlElement. Think of them as a wrapper for these values that represent something. There are different types of YamlElements such as:
+A YamlElement is basically anything that has a value. The number 5 is a YamlElement. A string with values "abcd" is a YamlElement. The boolean value true is a YamlElement. Think of them as a wrapper for these values that represent something. There are different types of YamlElements:
 
 1. YamlPrimitive (which represents a primitive value)
 2. YamlArray (represents an array and list) 
