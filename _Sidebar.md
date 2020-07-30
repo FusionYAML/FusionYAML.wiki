@@ -1,2 +1,3 @@
 * [Introduction](https://github.com/FusionYAML/FusionYAML/wiki)
+* [FusionYAML (class)](https://github.com/FusionYAML/FusionYAML/wiki/FusionYAML-class)
 * [YamlElements](https://github.com/FusionYAML/FusionYAML/wiki/YamlElements)
