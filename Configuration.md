@@ -12,7 +12,7 @@ There are different types of configurations:
 3. WebConfiguration
 4. ~~ObjectConfiguration~~
 ***
-## YamlConfigurations
+## YamlConfiguration
 
 YamlConfiguration is an implementation of Configuration. It has a similar function to that of YamlObject: store data and allow them to be modified. You can also easily retrieve data from YamlConfiguration:
 
