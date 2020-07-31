@@ -5,7 +5,7 @@ Think of it like a bridge. On one end there's a java object, and on the other en
 
 The TypeAdapter does the **serialization** (conversion from a java object to a YamlElement) and the **deserialization** (conversion from a YamlElement to a java obejct).
 
-There are built-in type adapters, one of them is the `PrimitiveTypeAdapter`, which is responsible for the serialization and the deserialization of yaml primitives. TypeAdapter is an abstract class, which is the superclass of `PrimitiveTypeAdapter`. It has too methods you should override: the `serialize` and the `deserialize` method. Lets, as an example, take a look at `PrimitiveTypeAdapter`'s `serialize` and `deserialize` methods:
+There are built-in type adapters, one of them is the `PrimitiveTypeAdapter`, which is responsible for the serialization and the deserialization of yaml primitives. TypeAdapter is an abstract class, which is the superclass of `PrimitiveTypeAdapter`. It has two methods you should override: the `serialize` and the `deserialize` method. Lets, as an example, take a look at `PrimitiveTypeAdapter`'s `serialize` and `deserialize` methods:
 
 ### Sample Serialize Method
 
