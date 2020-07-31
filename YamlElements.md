@@ -96,9 +96,9 @@ To add values to the YamlObject, you can take a look at the set functions. For e
 **Example**
 ```java
 YamlObject object = new YamlObject(fusionYAML);
-object.set("name", "Bob");
-object.set("age", 7);
-object.set("tall", false);
+object.set("name", new YamlPrimitive("Bob")); // or set("name", "Bob")
+object.set("age", new YamlPrimitive(7)); // or set("age", 7)
+object.set("tall", new YamlPrimitive(false)); // or set("tall", false)
 String str = fusionYAML.toYAML(object);
 ```
 Prints:
