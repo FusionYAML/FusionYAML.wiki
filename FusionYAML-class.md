@@ -42,7 +42,7 @@ String str = fYaml.toYAML(yamlObject); // dumps a yaml object
 String json = fYaml.toJSON(yamlObject, new Gson()); // dumps a yaml object
 ```
 
-### Please make sure to check [the FusionYAML class](https://github.com/FusionYAML/FusionYAML/blob/master/src/main/java/com/github/fusionyaml/FusionYAML.java) to kearn more about toYAML/toJSON functions and fromYAML/fromJSON functions, as well as other functions.
+### Please make sure to check [the FusionYAML class](https://github.com/FusionYAML/FusionYAML/blob/master/src/main/java/com/github/fusionyaml/FusionYAML.java) to learn more about toYAML/toJSON functions and fromYAML/fromJSON functions, as well as other functions.
 
 ## Customizing FusionYAML using a builder
 
