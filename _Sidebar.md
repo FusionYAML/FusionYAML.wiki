@@ -2,5 +2,5 @@
 * [FusionYAML (class)](https://github.com/FusionYAML/FusionYAML/wiki/FusionYAML-class)
 * [YamlElements](https://github.com/FusionYAML/FusionYAML/wiki/YamlElements)
 * [Configurations](https://github.com/FusionYAML/FusionYAML/wiki/Configuration)
-* Serialization
+* [Serialization and Deserialization](https://github.com/FusionYAML/FusionYAML/wiki/Serialization-and-Deserialization)
   * [TypeAdapters](https://github.com/FusionYAML/FusionYAML/wiki/TypeAdapter)
