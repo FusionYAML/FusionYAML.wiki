@@ -37,3 +37,16 @@ It may seem complicated, but it's not. In the serialize method, you can see that
 
 Here, you can see that there are lazy checks. If the `type` passed in is a boolean, then a `boolean` is returned and so on. Here, you can see that a `YamlElement` is converted to an `Object`, which is what deserialization is all about.
 
+## Built-in TypeAdapters
+
+It is important to understand different built-in `TypeAdapter`s in order to understand how do objects get serialized/deserialized. Lets say you have a List and you want to serialize it. `CollectionTypeAdapter` will be the appropriate type adapter and will serialize the list. If you want to serialize (or deserialize) a object of class `Foo`, `FusionYAML` will have to look for an appropriate type adapters. If there aren't any, then the fallback will be the `ObjectTypeAdapter`. Please note that `ObjectTypeAdapter`s can't serialize classes that are abstract.
+
+| TypeAdapter | Function |
+| ------------| ---------|
+| PrimitiveTypeAdapter | Serializes & Deserializes primitives and strings |
+| ArrayTypeAdapter | Serializes & Deserializes arrays (YAML arrays -> java arrays and vice versa) |
+| CollectionTypeAdapter | Serializes & Deserializes arrays (YAML arrays -> java collections and vice versa) |
+| DateTypeAdapter | Serializes & Deserializes dates |
+| EnumTypeAdapter | Serializes & Deserializes enum constants |
+| MapTypeAdapter  | Serializes & Deserializes maps |
+| ObjectTypeAdapter | Serializes & Deserializes objects |
