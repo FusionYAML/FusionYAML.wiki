@@ -34,7 +34,7 @@ You can retrieve it as an integer by calling:
 int i = primitive.getAsInt();
 ```
 
-... and so on.
+... etc
 
 ## YamlArray
 
