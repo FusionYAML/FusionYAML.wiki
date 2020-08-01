@@ -33,7 +33,7 @@ To convert a `Configuration` to a `YamlObject`, call:
 YamlObject obj = config.toYamlObject();
 ```
 And vice versa:
-``java
+```java
 Configuration config = obj.toConfiguration();
 ```
 
