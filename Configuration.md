@@ -32,6 +32,10 @@ To convert a `Configuration` to a `YamlObject`, call:
 ```java
 YamlObject obj = config.toYamlObject();
 ```
+And vice versa:
+``java
+Configuration config = obj.toConfiguration();
+```
 
 To set a value to a path:
 ```java
