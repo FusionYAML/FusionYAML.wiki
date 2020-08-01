@@ -63,7 +63,7 @@ When ObjectTypeAdapter is used for serialization, `a` key's name will be `fieldA
 
 ### YamlAdapter
 
-This annotation allows you to set a custom type adapter to a field. The type adapter's serialize and deserialize methods will be invoked. The field's type adapter will be ignored. Lets say you have a `Map` field named `foo`, you want `MyCustomTypeAdapter` to serialize and deserialize it. You'll have to write the following piece of code:
+This annotation allows you to set a custom type adapter to a field. The type adapter's serialize and deserialize methods will be invoked. The field's original type adapter will be ignored. Lets say you have a `Map` field named `foo`, you want `MyCustomTypeAdapter` to serialize and deserialize it. You'll have to write the following piece of code:
 
 ```java
 @YamlAdapter(MyCustomTypeAdapter.class)
