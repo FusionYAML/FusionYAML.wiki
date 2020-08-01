@@ -94,4 +94,4 @@ config.save(file); // saves the web config to a file
 
 ## ObjectConfiguration
 
-**Note:** ObjectConfiguration has been deprecated since there is no use to the configuration. ObjectConfiguration is a class that stores 1 serialized object. However, now YamlConfiguration automatically serializes any object passed in. Information about serialization and deserialization are out of the scope of this page.
+**Note:** ObjectConfiguration has been deprecated since there is no use to the configuration. ObjectConfiguration is a class that stores 1 serialized object. However, now YamlConfiguration automatically serializes any object passed in. Information about serialization and deserialization are out of the scope of this page and can be viewed [here](https://github.com/FusionYAML/FusionYAML/wiki/Serialization-and-Deserialization)
