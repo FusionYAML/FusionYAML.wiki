@@ -34,7 +34,7 @@ public class PersonImpl implements Person {
 }
 ```
 
-To create a TypeAdapter, you'll have to create a class extending `TypeAdapter`, which is a generic type:
+To create a TypeAdapter, you'll have to create a class extending `TypeAdapter`, which is a generified abstract class:
 ```java
 public class PersonTypeAdapter extends TypeAdapter<Person>
 ```
