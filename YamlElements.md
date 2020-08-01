@@ -63,8 +63,6 @@ The above is equivalent to:
 (key here): ["a", false]
 ```
 
-```java
-
 You can iterate over the array's values:
 ```java
 for (YamlElement element : array) {
