@@ -1,6 +1,6 @@
 ## What is a YamlElement?
 
-A YamlElement is basically anything that has a value. The number 5 is a YamlElement. A string with values "abcd" is a YamlElement. The boolean value true is a YamlElement. Think of them as a wrapper for these values that represent something. There are different types of YamlElements:
+A YamlElement is basically anything that has a value. The number 5 is a YamlElement. A string with value "abcd" is a YamlElement. The boolean value true is a YamlElement. Think of them as a wrapper for these values that represent something. There are different types of YamlElements:
 
 1. YamlPrimitive (which represents a primitive value)
 2. YamlArray (represents an array and list) 
@@ -22,6 +22,11 @@ A YamlPrimitive is an implementation of the YamlElement interface which represen
 3. Boolean
 4. Characters
 
+You can create an instance and pass in a primitive value or a string:
+```java
+YamlPrimitive primitive = new YamlPrimitive("abcd");
+```
+
 You can retrieve it as a string by calling:
 
 ```java
@@ -31,7 +36,7 @@ String str = primitive.getAsString();
 You can retrieve it as an integer by calling:
 
 ```java
-int i = primitive.getAsInt();
+int i = primitive.getAsInt(); // may throw an exception if it represents a string
 ```
 
 ... etc
@@ -46,8 +51,19 @@ A YamlArray represents a collection and an array that stores YamlElements. This 
 YamlArray array = new YamlArray(); // or YamlArray array = new YamlArray(list);
 array.add(new YamlPrimitive("a")); // or array.add("a");
 array.add(new YamlPrimitive(false)); // or array.add(false);
-array.add(anElement));
 ``` 
+
+The above is equivalent to:
+```yaml
+(key here):
+  - a
+  - false
+
+// and...
+(key here): ["a", false]
+```
+
+```java
 
 You can iterate over the array's values:
 ```java
@@ -85,8 +101,7 @@ path:
 
 You can create a YamlObject variable by doing the following:
 ```java
-YamlObject object = new YamlObject(fusionYAML);
-YamlObject obj2 = new YamlObject(); // creates an empty fusion yaml object internally
+YamlObject obj2 = new YamlObject(); 
 ```
 
 To add values to the YamlObject, you can take a look at the set functions. For example, YamlObject#set("path", 4) will assign `4` to the key `path`. If there is a key with the same name, it'll be modified and set to be equivalent to `4`.
@@ -95,7 +110,7 @@ To add values to the YamlObject, you can take a look at the set functions. For e
 
 **Example**
 ```java
-YamlObject object = new YamlObject(fusionYAML);
+YamlObject object = new YamlObject();
 object.set("name", new YamlPrimitive("Bob")); // or set("name", "Bob")
 object.set("age", new YamlPrimitive(7)); // or set("age", 7)
 object.set("tall", new YamlPrimitive(false)); // or set("tall", false)
