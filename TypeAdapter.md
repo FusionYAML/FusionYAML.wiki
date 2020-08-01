@@ -41,7 +41,7 @@ Here, you can see that there are lazy checks. If the `type` passed in is a boole
 
 It is important to understand different built-in `TypeAdapter`s in order to understand how do objects get serialized/deserialized. Lets say you have a List and you want to serialize it. `CollectionTypeAdapter` will be the appropriate type adapter and will serialize the list. 
 
-If you want to serialize (or deserialize) an object of class `Foo`, `FusionYAML` will have to look for an appropriate type adapters. If there aren't any, then the fallback will be the `ObjectTypeAdapter`. Please note that `ObjectTypeAdapter`s can't serialize classes that are abstract.
+If you want to serialize (or deserialize) an object of class `Foo`, `FusionYAML` will have to look for an appropriate type adapter. If there aren't any, then the fallback will be the `ObjectTypeAdapter`. Please note that `ObjectTypeAdapter`s can't serialize classes that are abstract.
 
 | TypeAdapter | Function |
 | ------------| ---------|
