@@ -39,7 +39,7 @@ To create a TypeAdapter, you'll have to create a class extending `TypeAdapter`, 
 public class PersonTypeAdapter extends TypeAdapter<Person>
 ```
 
-You'll have to override `serialize` and `deserialize` methods. Because `TypeAdapter`'s constructor requires a `FusionYAML` object (this is because all built-in type adapters do so), you'll have to pass in a FusionYAML to the super constructor. Lets create a constructor:
+You'll have to override `serialize` and `deserialize` methods. Because `TypeAdapter`'s constructor requires a `FusionYAML` object (this is because all built-in type adapters do so), you'll have to pass in a FusionYAML object to the super constructor. Lets create a constructor:
 
 ```java
 public PersonTypeAdapter() {
