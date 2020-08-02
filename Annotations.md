@@ -10,7 +10,7 @@ There are 5 annotations:
 4. SerializedName
 5. YamlAdapter
 
-> Please note that these will only work if the field or object is serialized by ObjectTypeAdapter and not by its own adapter.
+> Please note that these will only work if the field or object is serialized by ObjectTypeAdapter.
 > However, you can use reflection to check for these annotations and deal with the fields accordingly.
 ***
 
