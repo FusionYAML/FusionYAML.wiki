@@ -7,3 +7,4 @@
   * [TypeAdapters](https://github.com/FusionYAML/FusionYAML/wiki/TypeAdapter)
   * [Custom TypeAdapters](https://github.com/FusionYAML/FusionYAML/wiki/Creating-a-Custom-TypeAdapter)
   * [Annotations](https://github.com/FusionYAML/FusionYAML/wiki/Annotations)
+* [YamlReaders](https://github.com/FusionYAML/FusionYAML/wiki/YamlReaders)
