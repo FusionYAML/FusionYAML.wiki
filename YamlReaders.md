@@ -1,6 +1,6 @@
 ## What are YamlReaders?
 
-**YamlReader** is an abstract java class that extends *java.io.Reader* and *java.io.Closeable* (to allow try-with-resources). In most cases, users won't need to come across this class (because users can use the FusionYAML class to load yaml instead). The **YamlReader** class uses BufferedReader to read stuff with a buffer ranging from 4096 to 524288 (depending on the size).
+**YamlReader** is an abstract java class that extends *java.io.Reader* and *java.io.AutoCloseable* (to allow try-with-resources). In most cases, users won't need to come across this class (because users can use the FusionYAML class to load yaml instead). The **YamlReader** class uses BufferedReader to read stuff with a buffer ranging from 4096 to 524288 (depending on the size).
 
 > **Fun Fact:** The FusionYAML class and Configuration classes use **YamlReader**s to read YAML. 
 
